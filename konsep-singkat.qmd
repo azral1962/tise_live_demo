@@ -1,0 +1,58 @@
+# Pengantar Singkat TISE Live Demo
+
+## Naskah pemaparan lima menit
+
+Selamat pagi, Bapak dan Ibu sekalian.
+
+Saya ingin memulai dengan satu pertanyaan:
+
+> Jika sebuah sistem menjadi semakin pintar setiap kali digunakan, apakah manusia yang menggunakannya juga ikut menjadi semakin pintar?
+
+Pertanyaan ini penting karena hari ini kita berbicara tentang amanat untuk **mencerdaskan kehidupan bangsa** di tengah perkembangan *artificial intelligence* atau AI. Dalam konteks universitas dan *smart campus*, tantangan kita bukan sekadar menghadirkan teknologi yang canggih. Tantangan kita adalah memastikan bahwa teknologi benar-benar memperkuat kemampuan manusia dan masyarakat.
+
+Saya berasal dari bidang ilmu rekayasa. Dalam rekayasa, kita membangun sistem untuk memenuhi kebutuhan pengguna dan memecahkan masalah nyata. AI membuka kemungkinan yang luar biasa: sistem dapat mengenali pola, menyusun informasi, membantu mengambil keputusan, dan belajar dari hasilnya.
+
+Namun, kemajuan ini membawa dua risiko.
+
+Pertama, **deskilling**: kemampuan manusia menurun karena semakin jarang digunakan.
+
+Kedua, **hilangnya kendali**: keputusan penting perlahan diserahkan kepada mesin, atau kepada pihak yang menguasai mesin dan datanya.
+
+Karena itu, tujuan kita perlu dirumuskan ulang:
+
+> Kita tidak cukup membangun sistem yang cerdas. Kita perlu membangun sistem yang mencerdaskan manusia.
+
+Ukuran keberhasilannya bukan hanya seberapa cepat mesin memberikan jawaban. Ukuran yang lebih penting adalah: setelah menggunakan sistem tersebut, apakah manusia menjadi lebih mampu memahami masalah, membuat pertimbangan, dan mengambil keputusan?
+
+Di sinilah TISE hadir. TISE adalah **Triune-Intelligence Smart Engineering**, yaitu pendekatan rekayasa yang menggabungkan tiga bentuk kecerdasan.
+
+Pertama, **kecerdasan alamiah**: pengalaman, nilai, imajinasi, kreativitas, dan penilaian manusia.
+
+Kedua, **kecerdasan kolektif**: pengetahuan yang muncul ketika pengalaman banyak orang dipertemukan. Di dalamnya ada kesepakatan, tetapi juga perbedaan dan suara yang mungkin belum terwakili.
+
+Ketiga, **kecerdasan artifisial**: kemampuan AI untuk menyusun bukti, menemukan pola, dan menunjukkan bagian masalah yang masih belum jelas.
+
+Ketiganya memiliki peran yang berbeda. Manusia membawa pengalaman, nilai, dan otoritas keputusan. Komunitas membawa keragaman pengetahuan. AI membantu kita berpikir lebih terstruktur. **AI membantu prosesnya, tetapi keputusan dan tanggung jawab tetap berada pada manusia.**
+
+Lalu, di mana pendekatan ini dapat kita uji?
+
+Menurut saya, salah satu tempat terbaik adalah kampus. Universitas adalah sebuah **mini-universe**: dunia kecil tempat ilmu, teknologi, kebijakan, dan kehidupan sosial bertemu. Kampus dapat menjadi laboratorium hidup untuk menguji solusi sebelum diterapkan lebih luas di masyarakat.
+
+Ambil satu persoalan yang sangat mendasar: pangan. Bagaimana jika kampus dapat membangun sistem pangan sehat dan bergizi bagi mahasiswa, dosen, dan tenaga kependidikan secara berkelanjutan, inovatif, dan produktif?
+
+Persoalan ini tidak sederhana. Di dalamnya ada kebutuhan gizi, biaya, rantai pasok, preferensi warga, limbah, keadilan, dan tata kelola. Justru karena kompleks, masalah ini tepat menjadi arena belajar bersama.
+
+TISE membantu kita agar tidak terlalu cepat melompat kepada solusi. Masukan dari peserta disusun melalui empat pertanyaan dalam **Q-Cycle**:
+
+1. Masalah siapa yang ingin kita pecahkan?
+2. Kemampuan apa yang harus dimiliki sistem?
+3. Bagaimana peran, aliran informasi, dan tata kelolanya disusun?
+4. Prototipe apa yang dapat dibangun, diuji, dan diperbaiki?
+
+AI merangkum masukan dan menunjukkan celah, kemudian hasilnya dikembalikan kepada manusia untuk dinilai. Kita memberi tanggapan, menyampaikan alasan, dan memperbaiki rumusan pada putaran berikutnya. Dengan demikian, sistem belajar dari manusia dan manusia pun belajar melalui sistem.
+
+Hari ini, ruangan ini akan menjadi laboratorium kecil kecerdasan kolektif. Pengalaman Bapak dan Ibu akan menjadi bagian dari proses. Perbedaan pendapat tidak akan kita anggap sebagai gangguan, melainkan sebagai informasi penting.
+
+Mari kita uji bersama: dapatkah TISE membantu kita bukan hanya memperoleh jawaban lebih cepat, tetapi juga **mengajukan pertanyaan yang lebih baik, belajar bersama, dan menjadi lebih cerdas?**
+
+Terima kasih.
